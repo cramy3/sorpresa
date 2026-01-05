@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regalo Candlelight</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: radial-gradient(circle at center, #1a1a1a, #000);
+        color: #f5f5f5;
+        font-family: 'Georgia', serif;
+        text-align: center;
+    }
+    .container {
+        position: relative;
+        padding: 40px;
+        z-index: 2;
+    }
+    h1 {
+        font-size: 1.6em;
+        margin-bottom: 20px;
+    }
+    .candle {
+        position: fixed;
+        bottom: 40px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 20px;
+        height: 120px;
+        background: #f2e2c4;
+        border-radius: 10px;
+    }
+    .flame {
+        position: absolute;
+        top: -40px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 20px;
+        height: 40px;
+        background: radial-gradient(circle at 50% 80%, #fff176, #ff9800, transparent 70%);
+        border-radius: 50% 50% 50% 50%;
+        animation: flicker 0.15s infinite;
+    }
+    @keyframes flicker {
+        0% { transform: translateX(-50%) scale(1) rotate(-1deg); opacity: 0.9; }
+        50% { transform: translateX(-50%) scale(1.05) rotate(1deg); opacity: 1; }
+        100% { transform: translateX(-50%) scale(0.98) rotate(-0.5deg); opacity: 0.85; }
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎁 Vale para un par de entradas para ir a un concierto Candlelight<br>y una cena 🍷✨</h1>
+    </div>
+
+    <div class="candle">
+        <div class="flame"></div>
+    </div>
+</body>
+</html>
